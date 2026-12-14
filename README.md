@@ -11,7 +11,7 @@ Welcome to my official repository for the **Oasis Infobyte Data Science Internsh
 | **Task 2** | [Unemployment Analysis](https://github.com/Stevvn27/OIBSIP/tree/main/DataScience-Task2-Unemployment%20Analysis%20with%20Python) | Time-series analysis of unemployment rates | ✅ Completed |
 | **Task 3** | [Car Price Prediction](https://github.com/Stevvn27/OIBSIP/tree/main/DataScience-Task3-Car-price-prediction%20with%20Machine%20Learning) | Regression modeling to predict vehicle prices | ✅ Completed |
 | **Task 4** | [Email Spam Detection](https://github.com/Stevvn27/OIBSIP/tree/main/DataScience-Task4-email_spam_detection)| NLP text classification using TF-IDF & Naive Bayes | ✅ Completed |
-| **Task 5** | [Sales Prediction](DataScience-Task5-SalesPrediction/) | Sales forecasting using advertising metrics | ✅ Completed |
+| **Task 5** | [Sales Prediction](https://github.com/Stevvn27/OIBSIP/tree/main/DataScience-Task5-sales_prediction) | Sales forecasting using advertising metrics | ✅ Completed |
 
 ---
 
