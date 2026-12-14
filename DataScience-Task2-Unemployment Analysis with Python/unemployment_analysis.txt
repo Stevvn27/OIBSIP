@@ -1,0 +1,15 @@
+# Task 2: Unemployment Analysis 📉
+
+## 📌 Project Overview
+Exploratory data analysis (EDA) of unemployment rate trends, regional differences, and economic shock impacts (such as COVID-19 lockdowns) using Python, Pandas, Matplotlib, and Seaborn.
+
+## 📊 What This Notebook Covers
+- Direct dataset download from Kaggle via `kagglehub` and column name sanitization
+- Missing value checks, data type inspection, and date parsing
+- Time-series visualization of unemployment trends and lockdown spikes
+- Regional and area-level comparisons with key analytical takeaways
+
+## 🚀 How to Run
+1. Open `unemployment_analysis.ipynb` in Jupyter Notebook.
+2. Ensure `kagglehub`, `pandas`, `numpy`, `matplotlib`, and `seaborn` are installed.
+3. Run all cells from top to bottom.
